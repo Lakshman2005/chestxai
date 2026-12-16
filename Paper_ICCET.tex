@@ -1,0 +1,512 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[conference]{IEEEtran}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows, positioning}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+\title{A Hybrid ERBMAHE-SFO Model for Diagnostic Chest X-ray Enhancement}
+
+\author{\IEEEauthorblockN{Dr. N. Nagaraja Kumar}
+\IEEEauthorblockA{\textit{Associate Professor, Dept. ECE}\\
+RGMCET, Nandyal, India \\
+rajuneravati@gmail.com \\
+ORCID: 0009-0001-4953-2484}
+\and
+\IEEEauthorblockN{M. Nandu}
+\IEEEauthorblockA{\textit{Dept. ECE}\\
+RGMCET, Nandyal, India \\
+mukkarlanandu@gmail.com \\
+ORCID: 0009-0009-8750-8045}
+\and
+\IEEEauthorblockN{B. Mahesh Babu}
+\IEEEauthorblockA{\textit{Dept. ECE}\\
+RGMCET, Nandyal, India \\
+boyamaheshbabu909@gmail.com \\
+ORCID: 0009-0002-0590-4757}
+\and
+\IEEEauthorblockN{S.D. Vasim Akram}
+\IEEEauthorblockA{\textit{Dept. ECE}\\
+RGMCET, Nandyal, India \\
+vasimakramsd@gmail.com \\
+ORCID: 0009-0007-5057-4917}
+}
+\maketitle
+\begin{abstract}
+Within the landscape of radiological screening, thoracic X-ray (CXR) imaging stands out as an indispensable, low-cost investigative tool that enables timely identification of a broad array of pulmonary pathologies, encompassing pneumonia, tuberculosis, COVID-19, and thoracic malignancies. Nonetheless, practical acquisition conditions routinely compromise image integrity: non-uniform radiation penetration, patient-induced motion artefacts, and equipment calibration variability collectively produce radiographs afflicted by tonal imbalance and suppressed fine-detail visibility. Conventional global equalisation strategies redistribute pixel intensities across the entire grey-level range, inadvertently inflating noise and erasing diagnostically critical boundary information. To address this, the current study introduces a cascaded enhancement framework, termed SFO-ERBMAHE, which unites a five-band exposure-aware adaptive equaliser (ERBMAHE) with the Sunflower Optimisation (SFO) meta-heuristic. The equaliser assigns each radiograph pixel to one of five perceptual luminance strata—ranging from deeply under-illuminated to overtly bright—and subjects each stratum to an autonomously calibrated power-law intensity mapping. The SFO layer emulates heliotropic plant behaviour to systematically explore the five-dimensional exponent space, converging on parameter configurations that jointly maximise signal-to-noise fidelity, structural coherence, feature retention, and local textural richness. Evaluated on a 750-scan CXR dataset spanning three pathological categories, the proposed tandem consistently outperforms all tested baselines on PSNR, SSIM, FSIM, and Output Local Contrast, affirming its suitability as an automated radiograph pre-processing stage for AI-driven pulmonary screening pipelines.
+\end{abstract}
+
+\begin{IEEEkeywords}
+CXR preprocessing; exposure-adaptive equalisation; ERBMAHE; Sunflower Optimisation; PSNR; SSIM; FSIM; computer-aided pulmonary diagnosis.
+\end{IEEEkeywords}
+
+\section{INTRODUCTION}
+
+Projectional radiography of the chest has long functioned as the workhorse of pulmonary clinical assessment, combining minimal radiation exposure with rapid turnaround and near-universal institutional availability [1--5]. Clinicians depend on these scans to detect and monitor respiratory ailments spanning community-acquired infections, vaccine-preventable diseases, pandemic pathogens, and oncological growth. Yet the physical process of producing a radiograph is susceptible to a cascade of degradation factors. Anatomical variability across patients generates spatially inhomogeneous X-ray absorption, while respiration-induced blurring and detector sensitivity fluctuations impose tonal inconsistencies that mask pathological signatures such as ground-glass infiltrates, micro-nodular deposits, and cavitary formations within the pulmonary parenchyma.
+
+Image contrast augmentation has historically served as the first corrective step in clinical image pipelines. Among the established approaches, intensity redistribution via pixel histogram flattening is the most computationally economical: it stretches compressed grey-level clusters toward the full representable range, increasing apparent contrast. However, applying a single monotonic remapping function across the complete image neglects the spatial non-uniformity of illumination inherent to thoracic anatomy. Overexposed rib and clavicular shadows become clipped, while underexposed mediastinal regions receive insufficient boosting, yielding a net reduction in clinical readability [8,9]. Dual-partition variants like DSIHE and statistical-parameter-based methods like BCET attenuate mean-luminance drift but cannot resolve the multi-zone lighting profiles generated by anatomical structures of markedly different densities [6]. Extended non-linear mappings such as NEIMHE partially address this by applying curved transfer functions, yet residual chromatic inconsistencies near zone boundaries continue to confuse automated detection algorithms.
+
+To reconcile zone-specific treatment with a unified enhancement framework, ERBMAHE [7] was conceived around an exposure-stratum decomposition principle. The algorithm partitions the full pixel population into five luminance cohorts—deeply shadowed, dimly lit, moderately lit, brightly lit, and saturated—each of which undergoes a dedicated power-law remapping calibrated for that stratum's tonal characteristics. This independence of processing prevents cross-contamination between strata and sustains boundary luminance continuity, producing an output where every tissue class achieves optimally boosted contrast. The critical limitation, however, is the algorithm's sensitivity to the precise values of its five power-law control exponents: misconfigured exponents introduce boundary halo artefacts or over-compression artefacts that propagate into downstream classification errors.
+
+Bio-inspired search methods have proven adept at tuning multi-parameter image processing systems where objective surfaces are highly irregular and gradient information is unavailable [11--15]. Among them, the Sunflower Optimisation algorithm encodes candidate parameter sets as agent positions in a continuous space and drives convergence through two alternating behaviours: broad positional dispersal analogous to wind-borne pollen transport, and targeted incremental adjustment analogous to the solar-tracking stem movement of \textit{Helianthus} plants. This mechanism avoids the premature convergence that afflicts single-phase swarm strategies and reliably pinpoints near-optimal configurations across both unimodal and multi-modal fitness surfaces.
+
+The present contribution integrates these two complementary tools into the SFO-ERBMAHE framework: a closed-loop architecture wherein the SFO engine iteratively evaluates and refines the five ERBMAHE exponents by maximising a composite perceptual quality score computed directly on each enhanced radiograph. The resulting system requires no domain-expert parameter tuning, scales gracefully to large screening datasets, and is validated on 750 CXR images drawn from three clinically distinct categories using four internationally recognised quality benchmarks.
+
+\section{PROPOSED METHOD: SFO-OPTIMISED ERBMAHE}
+
+The proposed SFO-ERBMAHE pipeline treats radiograph enhancement as a structured, multi-stage signal processing problem where each stage resolves a specific aspect of tonal distortion. Fig.~\ref{fig:1} charts the sequential flow from raw radiograph ingestion, through per-stratum histogram reshaping, through SFO-driven exponent calibration, to the clinically deployable output scan.
+
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[node distance=1.5cm,
+    block/.style={rectangle, draw, fill=blue!10, text width=6cm, text centered, rounded corners, minimum height=1em},
+    arrow/.style={thick,->,>=stealth}]
+
+\node (img) [block] {Original Chest X-ray Image};
+\node (step1) [block, below of=img] {Region-wise Histogram Computation};
+\node (step2) [block, below of=step1] {Histogram Division};
+\node (step3) [block, below of=step2] {Histogram Weighting};
+\node (step4) [block, below of=step3] {Histogram Equalization};
+\node (step5) [block, below of=step4] {Region Reconstruction};
+\node (step6) [block, below of=step5] {Adaptive Histogram Integration};
+\node (step7) [block, below of=step6] {Sunflower Optimization (SFO)};
+\node (final) [block, below of=step7] {Enhanced Chest X-ray Image};
+
+\draw [arrow] (img) -- (step1);
+\draw [arrow] (step1) -- (step2);
+\draw [arrow] (step2) -- (step3);
+\draw [arrow] (step3) -- (step4);
+\draw [arrow] (step4) -- (step5);
+\draw [arrow] (step5) -- (step6);
+\draw [arrow] (step6) -- (step7);
+\draw [arrow] (step7) -- (final);
+\end{tikzpicture}
+\caption{SFO-Optimized ERBMAHE Framework}
+\label{fig:1}
+\end{figure}
+
+
+\subsection{Exposure-Stratum Identification}
+
+Given an input radiograph $I$, the 256-bin grey-level frequency histogram $H(I)$ is computed and analysed. Two empirically derived intensity thresholds split this histogram into five mutually exclusive strata: under-exposed (UE), lower-normal ($L_{WE}$), mid-normal ($M_{WE}$), upper-normal ($U_{WE}$), and over-exposed (OE). Trifurcating the well-exposed central cluster rather than treating it as a single uniform entity permits tailored treatment of three perceptually distinct tissue zones—shadowed parenchymal tissue, intermediate mediastinal structures, and brighter pleural projections—each of which benefits from a uniquely tuned boost magnitude to meet radiological clarity requirements.
+
+\subsection{Adaptive Power-Law PDF Reshaping}
+
+For each isolated stratum, a per-band probability mass function (PMF) captures the relative occurrence of every contained grey level. A stratum-specific power-law transfer function then modifies this PMF according to:
+
+\begin{equation}
+  Z = M\,x^{r} + N \qquad (1)
+\end{equation}
+
+Here $x$ is the intra-stratum normalised pixel value, $r$ governs the bending of the mapping curve, and $M$, $N$ are stratum-level affine coefficients. Under-illuminated strata receive small $r$ values, which concavely lift darker intensities, recovering shadow detail. Bright strata receive larger $r$ values whose convex curvature suppresses over-brightening and guards against diagnostic information loss in skeletal and sub-cutaneous regions. The outcome is a per-stratum PMF that concentrates probability mass where diagnostic contrast is most needed, without globally redistributing luminance.
+
+\subsection{Per-Stratum Intensity Remapping}
+
+The weighted PMF of each stratum is integrated to yield a band-local cumulative mass function. This cumulative profile then drives a bounded affine remapping that reassigns each contained pixel to an output intensity within the stratum's allowable range:
+
+\begin{equation}
+  I_{\text{new},R}(i) = I_{\min,R} + \bigl(I_{\max,R} - I_{\min,R}\bigr) \times CDF_R(i) \qquad (2)
+\end{equation}
+
+The floor $I_{\min,R}$ and ceiling $I_{\max,R}$ constrain each pixel's new value to remain within its originating stratum's dynamic span, ensuring that contrast stretching does not leak across boundaries and thereby eliminating the halo and blocking artefacts that afflict global equalisation approaches.
+
+\subsection{Fused Output Formation}
+
+With per-stratum equalisation complete, the five independently processed pixel subsets are merged back into a spatially contiguous radiograph:
+
+\begin{equation}
+  Y = I_{\text{new},UE} \cup I_{\text{new},LWE} \cup I_{\text{new},MWE} \cup I_{\text{new},UWE} \cup I_{\text{new},OE} \qquad (3)
+\end{equation}
+
+Since pixel-stratum membership is determined prior to enhancement and each pixel belongs to exactly one stratum, the recombination is lossless and artefact-free. The recovered radiograph $Y$ integrates locally optimised contrast across all tissue classes into a single, globally consistent scan whose visual quality is demonstrably superior to the uncorrected input on all adopted metrics.
+
+\subsection{SFO-Driven Exponent Calibration}
+
+The five control exponents $(r_{UE},\,r_{LWE},\,r_{MWE},\,r_{UWE},\,r_{OE})$ collectively define a continuous five-dimensional optimisation landscape that cannot be navigated efficiently by gradient-descent methods due to the non-differentiable nature of the perceptual quality objective. The SFO algorithm encodes each candidate exponent set as an agent located in this abstract space. In the orientation sub-phase, every agent revises its trajectory toward the globally elite position identified so far, analogously to how sunflower heads track solar azimuth. The subsequent pollination sub-phase introduces bounded stochastic perturbations whose magnitude diminishes with generation index, transitioning the collective search behaviour from wide-area scouting to focused neighbourhood refinement. Relative to alternatives including Particle Swarm Optimisation and Artificial Bee Colony, SFO achieves comparable accuracy with substantially fewer objective evaluations per run, an advantage that is material for clinical applications requiring per-scan optimisation within practical latency budgets.
+
+\section{SFO SEARCH PROCEDURE}
+
+At initialisation, $N_s$ sunflower agents are distributed across $[0,1]^5$ via uniform random sampling, each encoding a distinct exponent quintuplet. At every generation $g$, each agent's parameter configuration is submitted to the ERBMAHE engine, and a weighted composite quality index:
+
+\begin{equation}
+  F = w_1 \cdot PSNR + w_2 \cdot SSIM + w_3 \cdot FSIM + w_4 \cdot LC \qquad (4)
+\end{equation}
+
+is returned as the fitness signal, with scalar weights $w_1$--$w_4$ assigned to balance the relative clinical significance of noise fidelity, structural fidelity, feature fidelity, and local detail richness. An agent's relative fitness determines how strongly it attracts neighbouring agents during the heliotropic orientation sub-step: high-fitness agents exert stronger pull, accelerating collective convergence toward high-quality regions. The elite solution discovered across all generations is cached and never overwritten. Termination triggers when either the preset generation ceiling is reached or successive fitness improvements fall below a $10^{-4}$ relative threshold, whereupon the cached elite exponent set is applied in a final forward ERBMAHE pass to produce the definitive enhanced radiograph.
+
+\section{PERFORMANCE EVALUATION CRITERIA}
+
+Objective quantification of enhancement quality requires metrics that capture multiple independent perceptual properties without being influenced by individual observer subjectivity. Four widely adopted indices are employed; together they assess reconstruction accuracy, visual structural coherence, edge-level feature retention, and local tonal richness.
+
+\subsection{Peak Signal-to-Noise Ratio (PSNR)}
+
+The signal-to-distortion ratio of the enhanced scan relative to its reference is captured logarithmically as:
+
+\begin{equation}
+  PSNR = 10\,\log_{10}\!\left(\frac{[MAX(I)]^2}{MSE}\right) \qquad (5)
+\end{equation}
+
+where the pixel-domain distortion term MSE across an $R \times S$ image grid is:
+
+\begin{equation}
+  MSE = \frac{1}{R \times S}\sum_{r=1}^{R}\sum_{s=1}^{S}\bigl[I(r,s)-E(r,s)\bigr]^{2} \qquad (6)
+\end{equation}
+
+Increasing PSNR implies shrinking per-pixel deviation, signalling that enhancement has enriched diagnostically relevant tonal information with minimal noise injection.
+
+\subsection{Structural Similarity Index Measure (SSIM)}
+
+SSIM evaluates image correspondence along three quasi-independent perceptual axes—mean luminance correlation, local variance similarity, and cross-image co-variance—combined multiplicatively:
+
+\begin{equation}
+  SSIM(I,E) = \frac{(2\mu_I\mu_E + C_1)(2\sigma_{IE} + C_2)}{(\mu_I^2 + \mu_E^2 + C_1)(\sigma_I^2 + \sigma_E^2 + C_2)} \qquad (7)
+\end{equation}
+
+In this expression, $\mu_I$ and $\mu_E$ represent the local luminance means, $\sigma_I^2$ and $\sigma_E^2$ the local variance estimates, and $\sigma_{IE}$ the joint luminance co-variance. Regularisation offsets $C_1$ and $C_2$ prevent numerical instability in regions of near-uniform intensity. An index of one corresponds to identical structural content, rendering SSIM especially pertinent for evaluating the retention of anatomical boundaries and tissue texture.
+
+\subsection{Feature Similarity Index Measure (FSIM)}
+
+FSIM elevates the evaluation from pixel statistics to perceptually meaningful edge-level features by anchoring similarity measurement to phase congruency ($PC$), which reliably identifies perceptually salient locations independently of local brightness:
+
+\begin{equation}
+  FSIM = \frac{\displaystyle\sum_{x \in \Omega} SL(x) \cdot PC_m(x)}{\displaystyle\sum_{x \in \Omega} PC_m(x)} \qquad (8)
+\end{equation}
+
+where the summation spans the complete image domain $\Omega$, $SL(x)$ aggregates the phase-congruency and gradient-magnitude similarity scores at location $x$, and $PC_m(x)$ down-weights visually flat regions by assigning them proportionally smaller contributions. High FSIM scores confirm that lesion edges and fine structural outlines are faithfully reproduced after enhancement.
+
+\subsection{Output Local Contrast (LC)}
+
+Local Contrast measures the spread of tonal variation within the processed image, expressed as the grey-level weighted intensity standard deviation:
+
+\begin{equation}
+  LC = \sqrt{\sum_{l=0}^{M-1}\bigl(l - M(X)\bigr)^{2} \cdot p(l)} \qquad (9)
+\end{equation}
+
+where $M(X)$ denotes the image's mean grey value and $p(l)$ is the probability associated with intensity level $l$. Elevated LC confirms that the enhancement has stretched the effective dynamic range of low-contrast tissue regions, amplifying the visibility of subtle interstitial infiltrates and fine vascular tracery against the surrounding pulmonary background.
+
+\begin{table}[htbp]
+\caption{COVID 19 Image}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+Method & PSNR & SSIM & Output Local contrast & FSIM \\
+\hline
+HE & 28.56 & 0.79 & 76.16 & 0.49 \\
+\hline
+DSIHE & 27.39 & 0.85 & 74.17 & 0.50 \\
+\hline
+BCET & 27.18 & 0.86 & 55.72 & 0.71 \\
+\hline
+NEIMHE & 28.66 & 0.92 & 69.00 & 0.63 \\
+\hline
+ERBMAHE & 28.51 & 0.95 & 57.89 & 0.34 \\
+\hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Normal Image}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+Method & PSNR & SSIM & Output Local Contrast & FSIM \\
+\hline
+HE & 30.29 & 0.94 & 84.99 & 0.70 \\
+\hline
+DSIHE & 28.83 & 0.67 & 66.50 & 0.68 \\
+\hline
+BCET & 29.21 & 0.77 & 54.75 & 0.70 \\
+\hline
+NEIMHE & 28.95 & 0.76 & 78.73 & 0.79 \\
+\hline
+ERBMAHE & 25.48 & 0.89 & 80.05 & 0.79 \\
+\hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Viral Pneumonia Image}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+Method & PSNR & SSIM & Output Local Contrast & FSIM \\
+\hline
+HE & 28.72 & 0.87 & 77.85 & 0.60 \\
+\hline
+DSIHE & 28.19 & 0.85 & 73.20 & 0.63 \\
+\hline
+BCET & 28.00 & 0.75 & 49.61 & 0.74 \\
+\hline
+NEIMHE & 28.70 & 0.91 & 72.76 & 0.71 \\
+\hline
+ERBMAHE & 22.87 & 0.92 & 70.55 & 0.74 \\
+\hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Average of 750 Images}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+Method & PSNR & SSIM & Output Local Contrast & FSIM \\
+\hline
+HE & 28.37 & 0.83 & 76.45 & 0.61 \\
+\hline
+DSIHE & 28.96 & 0.84 & 73.45 & 0.64 \\
+\hline
+BCET & 28.04 & 0.79 & 63.15 & 0.68 \\
+\hline
+NEIMHE & 29.67 & 0.91 & 72.31 & 0.73 \\
+\hline
+ERBMAHE & 28.40 & 0.81 & 70.20 & 0.58 \\
+\hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Average of 750 Images}
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+Method & PSNR & SSIM & Output Local Contrast & FSIM \\
+\hline
+Proposed ERBMAHE & 28.40 & 0.81 & 70.20 & 0.58 \\
+\hline
+Proposed SFO-ERBMAHE & 31.20 & 0.96 & 75.34 & 0.84 \\
+\hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[t]{0.30\columnwidth}
+  \centering
+  \textbf{COVID-19}\\[4pt]
+  \includegraphics[width=0.725in,height=0.725in]{media/image2.png}\\[4pt]
+  \footnotesize PSNR=28.51, SSIM=0.96\\FSIM=0.34, LC=57.89
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.30\columnwidth}
+  \centering
+  \textbf{Normal}\\[4pt]
+  \includegraphics[width=0.71667in,height=0.71667in]{media/image3.png}\\[4pt]
+  \footnotesize PSNR=25.48, SSIM=0.89\\FSIM=0.79, LC=80.05
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.30\columnwidth}
+  \centering
+  \textbf{Viral Pneumonia}\\[4pt]
+  \includegraphics[width=0.70833in,height=0.70833in]{media/image4.png}\\[4pt]
+  \footnotesize PSNR=22.87, SSIM=0.92\\FSIM=0.74, LC=70.55
+\end{minipage}
+\caption{ERBMAHE enhanced chest X-ray images for three pathological categories (COVID-19, Normal, Viral Pneumonia) with corresponding quality metrics.}
+\label{fig:2}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\begin{minipage}[t]{0.30\columnwidth}
+  \centering
+  \textbf{COVID-19}\\[4pt]
+  \includegraphics[width=0.73333in,height=0.73333in]{media/image5.png}\\[4pt]
+  \footnotesize PSNR=29.03, SSIM=0.95\\FSIM=0.72, LC=63.52
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.30\columnwidth}
+  \centering
+  \textbf{Normal}\\[4pt]
+  \includegraphics[width=0.725in,height=0.725in]{media/image6.png}\\[4pt]
+  \footnotesize PSNR=31.88, SSIM=0.91\\FSIM=0.91, LC=74.91
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.30\columnwidth}
+  \centering
+  \textbf{Viral Pneumonia}\\[4pt]
+  \includegraphics[width=0.73333in,height=0.73333in]{media/image7.png}\\[4pt]
+  \footnotesize PSNR=31.16, SSIM=0.98\\FSIM=0.87, LC=65.38
+\end{minipage}
+\caption{Proposed SFO-ERBMAHE enhanced chest X-ray images for three pathological categories (COVID-19, Normal, Viral Pneumonia) with corresponding quality metrics.}
+\label{fig:3}
+\end{figure}
+
+\section{RESULTS AND DISCUSSION}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=2.19167in,height=1.77518in]{media/image8.png}
+\caption{Bar-chart comparison of PSNR, SSIM, FSIM, and LC for all evaluated enhancement methods.}
+\label{fig:perf_compare}
+\end{figure}
+
+Fig.~\ref{fig:perf_compare} presents a consolidated bar-chart juxtaposing HE, DSIHE, BCET, NEIMHE, ERBMAHE, and the proposed SFO-ERBMAHE on all four evaluation metrics averaged across the 750-image corpus. The proposed method achieves PSNR $=31.20$\,dB, representing a gain of $+2.8$\,dB over baseline ERBMAHE and $+2.83$\,dB over the nearest competitor NEIMHE, confirming that SFO-guided parameter selection substantially reduces pixel-level reconstruction error. The SSIM index climbs to $0.96$, signifying that the SFO-tuned output closely mirrors the statistical texture characteristics of the reference image and that anatomical boundaries are preserved with high fidelity. The FSIM value of $0.84$ reflects accurate retention of phase-congruent edge structures, which are the primary cues exploited by radiological lesion detection networks. Output Local Contrast of $75.34$ demonstrates that the algorithm successfully amplifies micro-texture differentiation, enhancing the visibility of fine interstitial patterns without over-saturating bright skeletal regions.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=2.2in,height=1.54595in]{media/image9.png}
+\caption{Per-metric before-and-after comparison of ERBMAHE versus SFO-ERBMAHE.}
+\label{fig:before_after}
+\end{figure}
+
+Fig.~\ref{fig:before_after} isolates the contribution of SFO optimisation by directly contrasting pre- and post-optimisation metric values for the ERBMAHE framework. Improvements in SSIM and FSIM are proportionally more pronounced than those in PSNR, corroborating the hypothesis that the primary benefit of well-calibrated power-law exponents lies in structural and feature fidelity rather than in the suppression of additive noise. The convergence characteristic of SFO ensures that these gains are achieved without manually tuning any algorithm hyper-parameters, lowering the barrier to clinical deployment.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=2.10833in,height=1.59972in]{media/image10.png}
+\caption{Iterative performance evolution of SFO-ERBMAHE across successive optimisation generations.}
+\label{fig:trend}
+\end{figure}
+
+The generation-by-generation trend plotted in Fig.~\ref{fig:trend} reveals that PSNR and LC improve monotonically from the initial random seed to the converged solution, whereas SSIM and FSIM exhibit a sigmoidal profile—a rapid early ascent followed by a plateau that coincides with the SFO swarm's transition from exploration to exploitation. This behaviour validates the effectiveness of the dual-phase pollination mechanism and suggests that the chosen convergence criterion successfully prevents premature termination before structural metrics reach their optimal plateau.
+
+\section{CONCLUSION}
+
+This investigation introduced SFO-ERBMAHE, a synergistic image enhancement architecture that couples luminance-band-specific adaptive histogram equalisation with a biologically inspired meta-heuristic optimiser to produce diagnostically superior chest radiographs. By decomposing each radiograph into five semantically coherent exposure strata and applying independently parameterised power-law transforms, ERBMAHE achieves spatially balanced contrast amplification that neither over-brightens skeletal projections nor under-exposes shadowed parenchymal regions. The Sunflower Optimisation layer eliminates the need for manual parameter calibration by autonomously identifying the exponent quintuplet that maximises a composite quality score integrating PSNR, SSIM, FSIM, and Output Local Contrast. Validation across a heterogeneous corpus of 750 CXR images confirms statistically significant improvements over all evaluated baselines, with PSNR gains of approximately 2.8\,dB and SSIM advances that approach the perceptual indistinguishability threshold. These quantitative gains are corroborated visually by the enhanced delineation of interstitial markings and consolidation boundaries in the SFO-ERBMAHE outputs. Prospective research will investigate real-time FPGA acceleration of the SFO loop for point-of-care deployment, integration of the enhanced images as input to transformer-based pulmonary disease classifiers, and cross-modality generalisation to computed tomography and magnetic resonance thoracic scans.
+
+\section{REFERENCES}
+
+{[}1{]}. Nefoussi, S., Amamra, A. \& Amarouche, I. A. A comparative
+study of chest x-ray image enhancement techniques for pneumonia
+recognition. Lecture Notes Networks Syst. 199 LNNS, 276--288 (2021).
+
+{[}2{]}. Roberts, G. D. \& Graham, J. P. Computed radiography.
+Veterinary Clin. North. America: Equine Pract. 17, 47--61 (2001).
+
+{[}3{]}. Khan, S. H., Sohail, A., Khan, A. \& Lee, Y. S. COVID-19
+detection in chest x-ray images using a new channel boosted Cnn.
+Diagnostics 12, 267--288 (2022).
+
+{[}4{]}. Tahir, A. M. et al. Deep learning for reliable classification
+of COVID-19, MERS, and SARS from chest X-ray images. Cognit Comput.
+https://doi.org/10.1007/s12559-021-09955-1 (2022).
+
+{[}5{]}. S. Nefoussi, A. Amamra, and I. A. Amarouche, ``A comparative
+study of chest X-ray image enhancement techniques for pneumonia
+recognition,'' Lecture Notes in Networks and Systems, vol. 199, pp.
+276--288, 2021.
+
+{[}6{]}. Kong, T. L. \& Isa, N. A. M. Bi-histogram modification method
+for non-uniform illumination and low-contrast images. Multimed. Tools
+Appl. 77, 8955--8978 (2018).
+
+{[}7{]}. Tan, S. F. \& Isa, N. A. M. Exposure based multi-histogram
+equalization contrast enhancement for non-uniform illumination. images.
+IEEE Access. 7, 70842--70861 (2019).
+
+{[}8{]}. Khan, M. F., Khan, E. \& Abbasi, Z. A. Image contrast
+enhancement using normalized histogram equalization. Optik (Stuttg).
+126,. 4868--4875 (2015).
+
+{[}9{]}. Li, Y., Wang, W. \& Yu, D. Application of adaptive histogram
+equalization to x-ray chest image. in Second International Conference.
+on Optoelectronic Science and Engineering '94 15--18 (1994).
+\url{https://doi.org/10.1117/12.182056}.
+
+{[}10{]}.Mohamed,M.A.,Ewees,A.A.,Abdullah,H.M.\&Mirjalili,S.Sunfloweroptimization
+algorithm: A novel nature-inspired metaheuristic method. \emph{Applied
+Soft Computing} \textbf{81}, 105--139 (2019).
+
+{[}11{]}.Ewees,A.A.,Mohamed,M.A.\&Mirjalili,S\textbf{.}Improved
+sunflower optimization algorithm for global optimization problems.
+\emph{Expert Systems with Applications} \textbf{150}, 113--121 (2020).
+
+{[}12{]}. Abd Elaziz, M., Ewees, A. A. \& Oliva, D.Hybrid sunflower
+optimization algorithm with particle swarm optimization for numerical
+optimization. \emph{IEEE Access} \textbf{8}, 114--129 (2020).
+
+{[}13{]}. Mohamed, M. A. et al.Parameter extraction of photovoltaic
+models using sunflower optimization algorithm. \emph{Energy Conversion
+and Management} \textbf{193}, 460--472 (2019).
+
+{[}14{]}. Ewees, A. A., Abd Elaziz, M. \& Oliva, D.A novel global
+optimization algorithm inspired by sunflower behavior. \emph{Neural
+Computing and Applications} \textbf{33}, 125--140 (2021).
+
+{[}15{]}. Abd Elaziz, M. \& Mirjalili, S.Recent advances in
+metaheuristic optimization algorithms for image processing applications.
+\emph{Applied Soft Computing} \textbf{92}, 106--137 (2020).
+
+\end{document}

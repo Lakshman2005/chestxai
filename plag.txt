@@ -1,0 +1,1156 @@
+Page 1 of 10 - Cover Page
+
+Submission ID trn:oid:::3618:140923343
+
+94 corrected on 16th May 2026.docx
+Federation for Integrated Arts & Management Studies
+
+Document Details
+Submission ID
+trn:oid:::3618:140923343
+
+6 Pages
+
+Submission Date
+
+2,853 Words
+
+May 29, 2026, 12:38 PM GMT+5:30
+
+17,593 Characters
+
+Download Date
+May 29, 2026, 12:43 PM GMT+5:30
+File Name
+94 corrected on 16th May 2026.docx
+File Size
+249.7 KB
+
+Page 1 of 10 - Cover Page
+
+Submission ID trn:oid:::3618:140923343
+
+Page 2 of 10 - Integrity Overview
+
+Submission ID trn:oid:::3618:140923343
+
+12% Overall Similarity
+The combined total of all matches, including overlapping sources, for each database.
+
+Filtered from the Report
+Bibliography
+
+Match Groups
+
+Top Sources
+
+31 Not Cited or Quoted 11%
+Matches with neither in-text citation nor quotation marks
+
+8%
+
+Internet sources
+
+9%
+
+Publications
+
+3 Missing Quotations 1%
+Matches that are still very similar to source material
+
+0%
+
+Submitted works (Student Papers)
+
+0 Missing Citation 0%
+Matches that have quotation marks, but no in-text citation
+0 Cited and Quoted 0%
+Matches with in-text citation present, but no quotation marks
+
+Integrity Flags
+1 Integrity Flag for Review
+Hidden Text
+185 suspect characters on 1 page
+Text is altered to blend into the white background of the document.
+
+Page 2 of 10 - Integrity Overview
+
+Our system's algorithms look deeply at a document for any inconsistencies that
+would set it apart from a normal submission. If we notice something strange, we flag
+it for you to review.
+A Flag is not necessarily an indicator of a problem. However, we'd recommend you
+focus your attention there for further review.
+
+Submission ID trn:oid:::3618:140923343
+
+Page 3 of 10 - Integrity Overview
+
+Match Groups
+
+Submission ID trn:oid:::3618:140923343
+
+Top Sources
+
+31 Not Cited or Quoted 11%
+Matches with neither in-text citation nor quotation marks
+
+8%
+
+Internet sources
+
+9%
+
+Publications
+
+3 Missing Quotations 1%
+Matches that are still very similar to source material
+
+0%
+
+Submitted works (Student Papers)
+
+0 Missing Citation 0%
+Matches that have quotation marks, but no in-text citation
+0 Cited and Quoted 0%
+Matches with in-text citation present, but no quotation marks
+
+Top Sources
+The sources with the highest number of matches within the submission. Overlapping sources will not be displayed.
+1
+
+Publication
+
+Shivam Gangwar, Reeta Devi, Nor Ashidi Mat Isa. "Optimized exposer region-bas…
+
+2
+
+Internet
+
+www.nature.com
+
+3
+
+4
+
+<1%
+
+Internet
+
+fastercapital.com
+
+<1%
+
+Internet
+
+synapse.zhihuiya.com
+
+10
+
+<1%
+
+Internet
+
+www.mdpi.com
+
+9
+
+<1%
+
+Internet
+
+www.extrica.com
+
+8
+
+<1%
+
+Internet
+
+link.springer.com
+
+7
+
+<1%
+
+Internet
+
+idr.nitk.ac.in
+
+6
+
+2%
+
+Publication
+
+Sithara Kanakaraj, Madhu S. Nair, Saidalavi Kalady. "SAR Image Super Resolution …
+
+5
+
+2%
+
+<1%
+
+Publication
+
+Alaa H. Sheer, Hazim G. Daway. "Chapter 13 Increasing Contrast in X-ray Images …
+
+Page 3 of 10 - Integrity Overview
+
+<1%
+
+Submission ID trn:oid:::3618:140923343
+
+Page 4 of 10 - Integrity Overview
+
+11
+
+Internet
+
+pmc.ncbi.nlm.nih.gov
+
+12
+
+<1%
+
+Publication
+
+Heming Jia, Kangjian Sun, Wenlong Song, Xiaoxu Peng, Chunbo Lang, Yao Li. "Mul…
+
+23
+
+<1%
+
+Publication
+
+Dhirendra Kumar Shukla, Shabir Ali, Sandhya Sharma. "Artificial Intelligence and …
+
+22
+
+<1%
+
+Publication
+
+Bhaskar Mondal, Shyam Singh Rajput. "Multimedia Security - Tools, Techniques, a…
+
+21
+
+<1%
+
+Publication
+
+Pankaj Kandhway, Ashish Kumar Bhandari. "An optimal adaptive thresholding ba…
+
+20
+
+<1%
+
+Internet
+
+www.researchgate.net
+
+19
+
+<1%
+
+Internet
+
+www.amrita.edu
+
+18
+
+<1%
+
+Internet
+
+repository.sdu.edu.kz
+
+17
+
+<1%
+
+Publication
+
+Xiaoli Bao, Heming Jia, Chunbo Lang. "A Novel Hybrid Harris Hawks Optimization …
+
+16
+
+<1%
+
+Publication
+
+Shivam Gangwar, Reeta Devi, Nor Ashidi Mat Isa. "Contrast enhancement in ches…
+
+15
+
+<1%
+
+Publication
+
+Simi V.R., Damodar Reddy Edla, Justin Joseph, Venkatanareshbabu Kuppili. "Para…
+
+14
+
+<1%
+
+Internet
+
+scripta.up.edu.mx
+
+13
+
+Submission ID trn:oid:::3618:140923343
+
+<1%
+
+Publication
+
+Sabrina Nefoussi, Abdenour Amamra, Idir Amine Amarouche. "An image compres…
+
+Page 4 of 10 - Integrity Overview
+
+<1%
+
+Submission ID trn:oid:::3618:140923343
+
+Page 5 of 10 - Integrity Submission
+
+Submission ID trn:oid:::3618:140923343
+
+A Hybrid ERBMAHE-SFO Model
+Diagnostic Chest X-ray Enhancement
+
+for
+
+Dr. N. Nagaraja Kumar
+
+M. Nandu
+
+B. Mahesh Babu
+
+Associate Professor, Dept. ECE
+
+Dept. ECE
+
+Dept. ECE
+
+RGMCET, Nandyal, India
+
+RGMCET, Nandyal, India
+
+RGMCET, Nandyal, India
+
+rajuneravati@gmail.com
+
+mukkarlanandu@gmail.com
+
+boyamaheshbabu909@gmail.com
+
+0009-0001-4953-2484
+
+0009-0009-8750-8045
+
+0009-0002-0590-4757
+
+S.D. Vasim Akram
+Dept. ECE
+RGMCET
+Nandyal, India
+vasimakramsd@gmail.com
+0009-0007-5057-4917
+
+11
+
+4
+1
+
+21
+9
+
+19
+
+Abstract- Chest X-ray (CXR) imaging is one of the most
+used and cost-effective imaging for pulmonary diseases
+like pneumonia, tuberculosis, lung cancer and COVID-19.
+The quality of CXR images is often poor and affected by
+irregular and non-uniform illumination because of
+exposure conditions and positioning of the patient as well
+as the equipment. On the patient’s side, the presence of
+motion in a radiograph may hinder the image
+interpretation process. Failure to enhance low-contrast
+areas, hidden lesions or uneven illumination could lead to
+misinterpretation and delay in the clinical decisionmaking process. Traditional methods for enhancing the
+contrast such as Histogram Equalization (HE), Brightness
+Preserving Bi-Histogram Equalization (BBHE), Dualistic
+Sub-Image Histogram Equalization (DSIHE) and Balance
+Contrast Enhancement Technique (BCET) [8-10]
+improve visibility, but they cause distortion of brightness,
+amplify the effect of noise, and fail to preserve structure
+information. In order to solve this problem, a new
+approach entitled ERBMAHE-SFO is proposed by
+incorporating regional multi-adaptive histogram
+equalization with Sunflower Optimization (SFO).The
+ERBMAHE approach segments the CXR image into
+under-exposed, properly exposed, and over-exposed areas
+and applies region-specific adaptive histogram
+equalization to attain uniform illumination, enhanced
+contrast, and preservation of structural details. The
+enhancement of images is done through histogram
+division, adaptive weighting, equalization at various
+stages, and reconstruction for enhancing brightness and
+local detail visibility. To improve performance further,
+those enhancements are optimized automatically using
+the Sunflower Optimization algorithm. The SFO
+algorithms provide improved global search capability,
+faster convergence speed, and better explorationexploitation balance for optimal contrast enhancement
+
+Page 5 of 10 - Integrity Submission
+
+and brightness preservation. The proposed approach was
+tested using 750 chest X-ray images using PSNR, SSIM,
+FSIM, and output local contrast metrics.
+The
+experimental results show improvement of contrast,
+structural preservation enhancement, and visual quality
+in comparison to conventional enhancement techniques.
+The SFO-optimized ERBMAHE framework is found to
+be a successful preprocessing solution for medical images,
+enhancing medical images for better computer-aided
+diagnosis and real-time clinical decision-making.
+Keywords: ERBMAHE,ContrastEnhancement, Sunflower
+Optimization, Chest X-ray, Structural Similarity, Feature
+Similarity.
+
+I . INTRODUCTION
+CXR Imaging includes photos taken of your
+chest. This method is relatively cheap, and it is also one
+of the most common ones. Diagnosis used across the
+world to diagnose. Lung diseases such as pneumonia,
+Tuberculosis, etc., COVID-19, and lung cancer.[1-4]
+Due to low cost, quick availability and easy access in
+urban and rural health care settings, CXR is useful in
+early detection of disease, follow-up of patients and
+clinical decision making in the routine. CXR image
+quality is often compromised due to low contrast, nonuniform
+illumination
+and
+noise
+artifacts.
+Inconsistencies in radiation condition due to patient
+positioning and anatomical thickness differences, and
+irregularities in equipment lead to degradations. As a
+result, critical anatomical structures and pathological
+features can be hidden, which can lead to misdiagnosis
+and postponement of treatment. In medical image
+analysis, enhancing the contrast of the image is an
+
+Submission ID trn:oid:::3618:140923343
+
+Page 6 of 10 - Integrity Submission
+
+1
+
+5
+
+2
+
+10
+
+1
+8
+
+important preprocessing step to improve visibility.
+Histogram Equalization (HE) [8-10] adds overall
+contrast to the image. It equalizes the histogram of pixel
+intensities. Nonetheless, HE often causes brightness
+distortion, noise amplification, and loss of fine
+structural details rendering it unsuitable for medical
+diagnosis. Many adaptive histogram-based techniques
+were put forward to mitigate limitations. Luminance
+saving Bi-Histogram. Equalization retains brightness
+but may create unnatural effects [6]. The technique
+known as DSIHE increases contrast while maintaining
+brightness but it can result in artifacts of uneven
+illumination.
+Balance
+Contrast
+Enhancement
+Technique (BCET) enhances contrast using statistical
+parameters but may lose essential diagnostic details.
+NEIMHE enhances visibility in low-contrast images,
+but large exposure variations introduce color artifacts
+in the output image. Moreover, many existing methods
+are either underexposed or overexposed in many
+regions, or well-exposed in some regions. To overcome
+those problems ERBMAHE has been introduced which
+is adjusted adaptive histogram based on exposure
+region leveling The photo has darkened detail areas.
+well-lit and overly bright areas and adaptive
+enhancement is applied independently in each region.
+It further guarantees uniform illumination while
+maintaining brightness consistency, improving fine
+structural details for a natural and meaningful
+diagnostic image. The success of ERBMAHE[7] is
+dependent on the proper choice of transformation
+parameters used to enhance contrast, preserve
+brightness, and keep structural details. Optimization
+techniques can be incorporated into image processing
+frameworks for better parameter selection. Many
+optimization algorithms inspired by swarm intelligence
+has a significant power to find optimal solutions in
+complicated search spaces [12-15]. In this study, we
+employ the Sunflower Optimization (SFO) algorithm,
+which is an optimization algorithm inspired by nature
+that will improve the parameters of ERBMAHE?
+(Extended Robust Bacterial Foraging and Mutation
+Algorithm) SFO is superior to the traditional
+optimization technique like Particle Swarm
+Optimization (PSO) in terms of global search
+capability, exploration–exploitation balance, and
+convergence speed.
+The proposed ERBMAHE model in this study,
+which was made for optimizing SFO, is used to
+increase the contrast of the chest x-ray image without
+sacrificing its details and brightness. This model is
+tested on 750 CXR images with different levels of
+brightness. The test results are analyzed based on four
+quality measures, namely, Peak Signal to Noise Ratio
+(PSNR), Structural Similarity Index (SSIM), Feature
+Similarity Index (FSIM), and output local difference.
+
+Page 6 of 10 - Integrity Submission
+
+Submission ID trn:oid:::3618:140923343
+
+The combination of exposure-based enhancement with
+nature-inspired optimization in the proposed technique
+provides a very effective preprocessing solution for
+medical image enhancement and computer-aided
+diagnosis systems.
+II. PROPOSED METHOD: SFO-OPTIMIZED
+ERBMAHE
+Despite these advances, the efficiency of
+ERBMAHE is contingent upon the optimal choice of
+parameters to ensure a harmonious contrast
+enhancement and preservation of brightness. This leads
+to the consideration of incorporating efficient
+optimization methods to further. The proposed
+technique is used for Brightness and Contrast
+improvement of chest X-ray images input in five initial
+phases.
+
+Fig 1:SFO-Optimized ERBMAHE
+
+• Step 1: Histogram segmentation
+• Step 2: Histogram weighting
+• Step 3: Histogram equalization
+• Step 4: Image fusion
+•Step5: Optimization by using Sunflower Optimization
+(SFO)
+Step 1: Detection of Exposure Regions
+Initially, the input CXR image I is
+obtained and its histogram is calculated.
+Calculation of H(I)
+The histogram is divided into three exposure
+regions depending upon their intensity value
+
+Submission ID trn:oid:::3618:140923343
+
+Page 7 of 10 - Integrity Submission
+
+14
+2
+
+as follows:
+Under-exposure region (UE)
+Well-exposure region (WE)
+Over-exposure region (OE)
+Well-exposure region is further divided into
+three sub-regions as follows:
+Low well-exposure (L_WE)
+Medium well-exposure (M_WE)
+High well-exposure (U_WE)
+This is done to ensure that each exposure region is
+adaptively enhanced without causing overenhancement and brightness distortion.
+Stage 2: Histogram Weighting
+The probability density function (PDF) is calculated for
+each of the sub-regions. Next, the weighted probability
+density function is calculated using a non-linear
+transformation
+𝑍 = 𝑀𝑥 + 𝑁
+1
+where:
+x stands for the normalized intensity values
+r symbolizes the power-law index
+M and N are constants
+The value of r determines the degree of enhancement
+in every exposure region. Smaller values of
+r are used for darker regions, while larger values avoid
+over-enhancement in brighter regions. The weighted
+PDF balances the enhancement of contrast in all
+exposure regions.
+Stage 3: Histogram Equalization
+CDF of each weighted sub-histogram is computed.
+Intensity values are generated using the formula:
+Inew,R(i)=Imin,R+(Imax ,R−Imin,R)×CDFR(i)
+2
+Each exposure region is processed separately to ensure
+controlled contrast enhancement.
+Stage 4: Image Composition
+
+22
+13
+12
+2
+
+20
+
+When the equalization is complete, the final enhanced
+image is acquired by merging all the enhanced sub
+images (UE, L_WE, M_WE, U_WE, and OE) as
+follows.
+Y=Inew,UE∪Inew,LWE∪Inew,MWE∪Inew,UWE∪Inew,OE
+3
+The output of this stage is a CXR image that is
+uniformly enhanced with greater visibility.
+
+16
+
+Submission ID trn:oid:::3618:140923343
+
+𝑟𝑈𝐸,𝑟𝐿𝑊𝐸,𝑟𝑀𝑊𝐸,𝑟𝑈𝑊𝐸,𝑟𝑂𝐸,rUE,rLWE,rMWE,rU
+WE,rOE.To achieve optimal parameters automatically,
+the Sunflower Optimization (SFO) algorithm is used.
+SFO is a metaheuristic algorithm which inspired from
+the nature and orientation process of sunflower plants.
+It has robust global search ability and explorationexploitation properties.
+III. SFO OPTIMIZATION PROCESS
+Initialize sunflower population (candidate parameter
+sets).
+Specify search range for each power-law parameter in
+[0,1].
+Use ERBMAHE with the current parameter settings.
+Assess image quality based on objective measures:
+ PSNR
+ SSIM
+ FSIM
+ Output Local Contrast
+IV. CALCULATE FITNESS FUNCTION
+F=w1×PSNR+w2×SSIM+w3×FSIM+w4×LC
+4
+Update sunflower locations according to the rules of
+pollination and orientation.
+Repeat until the highest count of iterations or.
+convergence conditions are satisfied. Choose the best
+parameter combination and produce the final enhanced
+image.
+V. PARAMETERS
+The Analysis of Images it is claimed that the analysis
+of the images is qualitative since it involves
+preservation of brightness, naturalness, and contrast.
+Qualitative analysis of images is vital to guarantee that
+image processing algorithm generates images that are
+aesthetically appealing and retain anatomical
+structures.
+The qualitative analysis of the images may not be
+precise due to the subjective nature of human vision. As
+a result, the quality of commonly used picture is
+measured quantitatively by the image quality metrics.
+The PSNR, SSIM, FSIM and LC are measured to
+analyse image enhancement algorithm’s performance.
+A. Peak Signal to Noise Ratio(PSNR)
+PSNR is the image enhancement metric that
+measures the distortion existing in the image the picture
+source information is better preserved at a higher PSNR
+value.
+
+Stage 5: SFO-Based Parameter Optimization
+
+𝑃𝑆𝑁𝑅 = 10 𝑙𝑜𝑔10 ((𝑀𝐴𝑋(𝐼))^2 / 𝑀𝑆𝐸)
+
+The efficiency of ERBMAHE is contingent on the
+optimal choice of power-law parameters
+
+where 𝑀𝑎𝑥(𝐼 )represents the highest achievable pixel
+intensity value.
+
+Page 7 of 10 - Integrity Submission
+
+5
+
+Submission ID trn:oid:::3618:140923343
+
+Page 8 of 10 - Integrity Submission
+
+Submission ID trn:oid:::3618:140923343
+
+2
+5
+
+Mean squared error (MSE) is defined as
+
+2
+
+𝑀𝑆𝐸 = \𝑓𝑟𝑎𝑐{1}{𝑅 × 𝑆} ∑_{𝑟 = 1}^({𝑅} ∑_{𝑠
+= 1}^({𝑆} [𝐼(𝑟, 𝑠)
+− 𝐸(𝑟, 𝑠)]^2))
+6
+
+17
+1
+
+where 𝑀(𝑋)represents the mean brightness of the
+enhanced image and the probability of light function of
+density denoting the brightness level.𝑙.
+An increase in LC indicates improved contrast and
+better visibility of local image details.
+
+where Here, it is ranging from 1 to R and from 1 to S,
+where R and S represent the number of rows and
+columns respectively and I(r,s) and E(r,s) represents the
+pixel intensities of input and enhanced image
+respectively.
+B. Structural Similarity Index.
+Measure or assess the structural similarity of input and
+enhanced image based on the luminance, contrast and
+structure.
+
+7
+
+15
+
+𝑆𝑆𝐼𝑀(𝐼, 𝐸) = \𝑓𝑟𝑎𝑐 (2𝜇 𝜇 + 𝐶 ) 2𝜎{ } +
+𝐶 {(𝜇 + 𝜇 + 𝐶 )(𝜎 + 𝜎 + 𝐶 )}
+
+7
+
+where 𝜇_𝐼and 𝜇_𝐸denote mean intensities, 𝜎_𝐼^2and
+𝜎_𝐸^2represent variances, and 𝜎_𝐼𝐸is the covariance
+between the input and enhanced images. Constants
+𝐶_1and 𝐶_2stabilize the division.
+The SSIM values are measured from a range of 0 to 1
+with greater values closer to 1 showing a better
+structural similarity.
+
+18
+
+C. Feature Similarity Index (FSIM)
+
+3
+
+Method
+
+PSNR
+
+SSIM
+
+HE
+DSIHE
+BCET
+NEIMHE
+ERBMAHE
+
+28.56
+27.39
+27.18
+28.66
+28.51
+
+0.79
+0.85
+0.86
+0.92
+0.95
+
+Output
+Local
+contrast
+76.16
+74.17
+55.72
+69.00
+57.89
+
+FSIM
+
+Output
+Local
+Contrast
+84.99
+66.50
+54.75
+78.73
+80.05
+
+FSIM
+
+Output
+Local
+Contrast
+77.85
+73.20
+49.61
+72.76
+70.55
+
+FSIM
+
+Output
+Local
+Contrast
+76.45
+73.45
+63.15
+72.31
+
+FSIM
+
+70.20
+
+0.58
+FSIM
+
+0.84
+
+0.49
+0.50
+0.71
+0.63
+0.34
+
+Table 2: Normal Image
+Method
+
+PSNR
+
+SSIM
+
+HE
+DSIHE
+BCET
+NEIMHE
+ERBMAHE
+
+30.29
+28.83
+29.21
+28.95
+25.48
+
+0.94
+0.67
+0.77
+0.76
+0.89
+
+0.70
+0.68
+0.70
+0.79
+0.79
+
+Table 3: Viral Pneumonia Image
+Method
+
+PSNR
+
+SSIM
+
+HE
+DSIHE
+BCET
+NEIMHE
+ERBMAHE
+
+28.72
+28.19
+28.00
+28.70
+22.87
+
+0.87
+0.85
+0.75
+0.91
+0.92
+
+0.60
+0.63
+0.74
+0.71
+0.74
+
+Table 4: Average of 750 Images
+
+FSIM compares the similarity of the test and
+reference images using phase congruency and gradient.
+The features of magnitude are important for
+maintaining structural and diagnostic information.
+𝐹𝑆𝐼𝑀 = \𝑓𝑟𝑎𝑐{∑_({𝑥
+∈ 𝑖𝑚𝑎𝑔𝑒} 𝑆_𝐿(𝑥) )
+⋅ 𝑃𝐶_𝑚(𝑥) }{∑_({𝑥
+∈ 𝑖𝑚𝑎𝑔𝑒}𝑃𝐶_𝑚(𝑥) )}
+
+Table 1: COVID 19 Image
+
+Method
+
+PSNR
+
+SSIM
+
+HE
+DSIHE
+BCET
+NEIMHE
+
+28.37
+28.96
+28.04
+29.67
+
+0.83
+0.84
+0.79
+0.91
+
+ERBMAHE
+28.40
+0.81
+Table 5: Average of 750 Images
+
+8
+
+where 𝑆𝐿(𝑥)represents the similarity measure at pixel
+𝑥, and 𝑃𝐶_𝑚 (𝑥)denotes the phase congruency value
+present in pixel x.The addition occurs across all pixels
+of the image.
+The range of FSIM value is 0 to 1, where greater value
+delivers better preservation of features.
+
+Method
+
+PSNR
+
+SSIM
+
+Proposed
+ERBMAHE
+Proposed
+SFOERBMAHE
+
+28.40
+
+0.81
+
+Output
+Local
+Contrast
+70.20
+
+31.20
+
+0.96
+
+75.34
+
+COVID-19
+
+Normal
+
+0.61
+0.64
+0.68
+0.73
+
+0.58
+
+Viral Pneumonia
+
+D. Local Contrast (LC)
+Local contrast assesses how much
+enhancement of. The fine details are visible from gray
+level variations.Consequent image.
+1
+
+𝐿𝐶 = √{∑_{𝑙 = 0}^{𝑀 − 1} (𝑙 − 𝑀(𝑋))^2
+⋅ 𝑝(𝑙)}
+9
+
+Page 8 of 10 - Integrity Submission
+
+PSNR=28.51,SSIM=0.96 PSNR=25.48,SSIM=0.89
+FSIM=0.34,LC=57.89
+FSIM=0.79,LC=80.05
+
+PSNR=22.87,SSIM=0.92
+FSIM=0.74,LC=70.55
+
+Fig 2:ERBMAHE
+
+Submission ID trn:oid:::3618:140923343
+
+Page 9 of 10 - Integrity Submission
+
+COVID-19
+
+PSNR=29.03,SSIM=0.95
+FSIM=0.72,LC=63.52
+
+Submission ID trn:oid:::3618:140923343
+
+Normal
+
+Viral Pneumonia
+
+PSNR=31.88,SSIM=0.91
+FSIM=0.91,LC=74.91
+
+PSNR=31.16,SSIM=0.98
+FSIM=0.87,LC=65.38
+
+Fig3: Proposed SFO-ERBMAHE
+
+VI. RESULTS AND DISCUSSION
+
+Fig. 6: Performance Trend
+Performance Improvement Trend Line Graph
+Observations
+Trend in improvement is increasing across all metrics.
+There is a steady increase in PSNR and LC, implying
+improvement in enhancement.
+The value of SSIM and FSIM approaches an optimal level to
+ensure proper preservation of medical information.
+The above trend indicates that the proposed technique has
+performed balancing enhancement successfully.
+
+VII. CONCLUSION
+Fig. 4: Performance Comparison of Methods
+1
+
+The above diagram shows the performance comparison
+between the algorithms ERBMAHE and SFO-ERBMAHE
+for various performance criteria.
+The output is seen in such a manner that:
+PSNR value rises from about 28.4 to 31.2, meaning there is
+less noise and more fidelity in the output.
+There is a significant rise in the SSIM score and it nearly
+touches one, signifying high structural similarity.
+FSIM score rises, depicting better feature preservation.
+Local Contrast value rises, depicting more visible features in
+output images.
+
+6
+
+4
+
+Fig. 5: Before vs After Optimization
+In this figure, you can see how well our optimization works
+by comparing before-and-after figures.
+It can be clearly seen that:
+For all metrics (PSNR, SSIM, FSIM, LC), the values after
+optimization are bigger.
+For SSIM and FSIM, the differences are more pronounced
+since they play a major role in medical images.
+These parameters lead to clearer and sharper images after
+optimization.
+Therefore, the SFO algorithm helps optimize parameters
+effectively.
+
+23
+
+Page 9 of 10 - Integrity Submission
+
+This paper introduced an advanced contrast
+improvement scheme for chest X-ray (CXR) images by
+combining Sunflower Optimization (SFO) with the
+technique called Exposure Region-Based Modified
+Adaptive Histogram Equalization. The proposed
+scheme employs a partitioning of CXR image into
+exposure regions in order to better tackle contrast and
+uneven illumination by adaptively improving the image
+while optimally adjusting the transformation
+parameters with the SFO algorithm.The exposure
+region-based enhancement technique balances the
+illumination and maintains the structural details, and
+the SFO algorithm optimizes the global parameters for
+effective enhancement. The proposed scheme is
+effective in contrast enhancement, maintaining the
+consistency of brightness, and preserving the structural
+details necessary for clinical analysis.The proposed
+scheme is tested on 750 chest X-ray images using
+quantitative parameters. For example, Peak Signal-toNoise Ratio (PSNR), Structural Similarity Index
+(SSIM), and Feature Similarity Index (FSIM)., and
+Output Local Contrast. These qualitative parameters
+show better results compared to existing methods. The
+experimental results verify that the SFO-optimized
+ERBMAHE algorithm is capable of generating natural
+and diagnostic images with enhanced contrast and fine
+details. Hence, the proposed method can be considered
+an effective preprocessing tool for medical image
+analysis and computer-aided diagnosis systems.
+The future scope of the proposed work can be
+based on the development of real-time medical
+applications, integration of deep learning-based
+diagnostic systems, and evaluation of the proposed
+method on other medical imaging modalities.
+
+Submission ID trn:oid:::3618:140923343
+
+Page 10 of 10 - Integrity Submission
+
+Submission ID trn:oid:::3618:140923343
+
+VIII. REFERENCES
+[1]. Nefoussi, S., Amamra, A. & Amarouche, I. A. A comparative
+study of chest x-ray image enhancement techniques for pneumonia
+recognition. Lecture Notes Networks Syst. 199 LNNS, 276–288
+(2021).
+[2]. Roberts, G. D. & Graham, J. P. Computed radiography.
+Veterinary Clin. North. America: Equine Pract. 17, 47–61 (2001).
+[3]. Khan, S. H., Sohail, A., Khan, A. & Lee, Y. S. COVID-19
+detection in chest x-ray images using a new channel boosted Cnn.
+Diagnostics 12, 267–288 (2022).
+[4]. Tahir, A. M. et al. Deep learning for reliable classification of
+COVID-19, MERS, and SARS from chest X-ray images. Cognit
+Comput. https://doi.org/10.1007/s12559-021-09955-1 (2022).
+[5]. S. Nefoussi, A. Amamra, and I. A. Amarouche, “A comparative
+study of chest X-ray image enhancement techniques for pneumonia
+recognition,” Lecture Notes in Networks and Systems, vol. 199, pp.
+276–288, 2021.
+[6]. Kong, T. L. & Isa, N. A. M. Bi-histogram modification method
+for non-uniform illumination and low-contrast images. Multimed.
+Tools Appl. 77, 8955–8978 (2018).
+[7]. Tan, S. F. & Isa, N. A. M. Exposure based multi-histogram
+equalization contrast enhancement for non-uniform illumination.
+images. IEEE Access. 7, 70842–70861 (2019).
+[8]. Khan, M. F., Khan, E. & Abbasi, Z. A. Image contrast
+enhancement using normalized histogram equalization. Optik
+(Stuttg). 126,. 4868–4875 (2015).
+[9]. Li, Y., Wang, W. & Yu, D. Application of adaptive histogram
+equalization to x-ray chest image. in Second International
+Conference. on Optoelectronic Science and Engineering ’94 15–18
+(1994). https://doi.org/10.1117/12.182056.
+[10].Mohamed,M.A.,Ewees,A.A.,Abdullah,H.M.&Mirjalili,S.Sunfl
+oweroptimization algorithm: A novel nature-inspired metaheuristic
+method. Applied Soft Computing 81, 105–139 (2019).
+[11].Ewees,A.A.,Mohamed,M.A.&Mirjalili,S.Improved sunflower
+optimization algorithm for global optimization problems. Expert
+Systems with Applications 150, 113–121 (2020).
+[12]. Abd Elaziz, M., Ewees, A. A. & Oliva, D.Hybrid sunflower
+optimization algorithm with particle swarm optimization for
+numerical optimization. IEEE Access 8, 114–129 (2020).
+[13]. Mohamed, M. A. et al.Parameter extraction of photovoltaic
+models using sunflower optimization algorithm. Energy Conversion
+and Management 193, 460–472 (2019).
+[14]. Ewees, A. A., Abd Elaziz, M. & Oliva, D.A novel global
+optimization algorithm inspired by sunflower behavior. Neural
+Computing and Applications 33, 125–140 (2021).
+[15]. Abd Elaziz, M. & Mirjalili, S.Recent advances in metaheuristic
+optimization algorithms for image processing applications. Applied
+Soft Computing 92, 106–137 (2020).
+
+Page 10 of 10 - Integrity Submission
+
+Submission ID trn:oid:::3618:140923343
+
+
